@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ember & Oak Steakhouse | Luxe Vancouver Steakhouse Website</title>
+    <meta name="description" content="Ember & Oak Steakhouse is a fictional luxury Vancouver steakhouse portfolio project with cinematic video hero, menus, reservations, private dining, cellar, and operations UI." />
+    <link rel="icon" href="assets/ember-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand-link" href="index.html" aria-label="Ember and Oak home"><img src="assets/ember-logo.svg" alt="Ember & Oak Steakhouse" /></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="menu.html" data-page="menu.html">Menu</a>
+        <a href="cellar.html" data-page="cellar.html">Cellar</a>
+        <a href="private-dining.html" data-page="private-dining.html">Private Dining</a>
+        <a href="reservations.html" data-page="reservations.html">Reservations</a>
+        <a href="ops.html" data-page="ops.html">Ops</a>
+      </nav>
+      <a class="reserve-button" href="reservations.html">Reserve</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button>
+    </header>
+
+    <aside class="mobile-menu" data-mobile-menu>
+      <nav><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="cellar.html">Cellar</a><a href="private-dining.html">Private Dining</a><a href="reservations.html">Reservations</a><a href="ops.html">Ops</a></nav>
+      <p>Prime Canadian beef, ember-fired seafood, a serious cellar, private dining, and reservation UX built like a real hospitality client.</p>
+    </aside>
+
+    <main>
+      <section class="video-hero">
+        <video class="hero-video" autoplay muted loop playsinline poster="https://assets.mixkit.co/videos/2774/2774-thumb-720-0.jpg" aria-label="Steak placed on a hot grill">
+          <source src="https://assets.mixkit.co/videos/2774/2774-1080.mp4" type="video/mp4" />
+        </video>
+        <img class="hero-poster" src="https://assets.mixkit.co/videos/2774/2774-thumb-720-0.jpg" alt="Steak on a hot grill" />
+        <div class="hero-inner hero-layout">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow">Dry-aged steakhouse - Vancouver</p>
+            <h1>Fire, marble, and the best table in the room.</h1>
+            <p>Ember & Oak is a cinematic steakhouse concept shaped for reservations, private dining, wine-led storytelling, and a premium first impression.</p>
+            <div class="hero-actions">
+              <a class="button ember" href="reservations.html">Reserve a table</a>
+              <a class="button ghost" href="menu.html">View menu</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" data-reveal>
+            <p class="eyebrow">Tonight's board</p>
+            <strong>45-day ribeye</strong>
+            <p>Bone-in, ember seared, finished with marrow butter and smoked sea salt.</p>
+            <dl>
+              <div><dt>Open</dt><dd>5 PM - late</dd></div>
+              <div><dt>Chef's cut</dt><dd>Limited 18 orders</dd></div>
+              <div><dt>Cellar</dt><dd>312 labels</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <div class="scroll-cue" aria-hidden="true"><span></span></div>
+      </section>
+
+      <section class="section cream">
+        <div class="section-inner story-grid">
+          <div class="story-image" data-reveal>
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1300&q=85" alt="Steak being grilled over flames" />
+          </div>
+          <div class="story-copy" data-reveal>
+            <div>
+              <p class="eyebrow">Hospitality system</p>
+              <h2>Built like a restaurant people actually book.</h2>
+              <p>The site sells the room, the fire, the cuts, the cellar, and the ease of reserving. It also shows the backend thinking a steakhouse needs: table inventory, guest notes, deposits, private dining leads, and service pacing.</p>
+            </div>
+            <div class="proof-grid">
+              <div><strong>92</strong><span>Seats</span></div>
+              <div><strong>3</strong><span>Dining rooms</span></div>
+              <div><strong>312</strong><span>Wine labels</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <div class="section-heading" data-reveal>
+            <div><p class="eyebrow">Signature plates</p><h2>Menu cards that feel premium before the first bite.</h2></div>
+            <p>Good restaurant sites sell choices fast: the cut, the story, the price, the pairing, and the path to book.</p>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-item" data-reveal><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Sliced steak on a board" /><div class="menu-copy"><div class="menu-line"><h3>Ribeye 45</h3><strong>$78</strong></div><p>Prime bone-in ribeye, smoked marrow butter, ember salt, jus.</p></div></article>
+            <article class="menu-item" data-reveal><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=900&q=85" alt="Steak dinner plate" /><div class="menu-copy"><div class="menu-line"><h3>Striploin</h3><strong>$64</strong></div><p>Canadian striploin, peppercorn glaze, charred onion, crispy herbs.</p></div></article>
+            <article class="menu-item" data-reveal><img src="https://images.unsplash.com/photo-1615937657715-bc7b4b7962c1?auto=format&fit=crop&w=900&q=85" alt="Seafood and steak dinner table" /><div class="menu-copy"><div class="menu-line"><h3>Surf Fire</h3><strong>$92</strong></div><p>Filet, split prawns, garlic butter, lemon coal, potato pave.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wine">
+        <div class="section-inner split-cta">
+          <div class="split-copy" data-reveal>
+            <p class="eyebrow">Private rooms</p>
+            <h2>Board dinners, chef counters, and late celebrations.</h2>
+            <p>Private dining pages need to feel high-touch. This concept gives guests packages, room options, inquiry flow, and an ops-ready lead pipeline.</p>
+            <div class="hero-actions">
+              <a class="button ember" href="private-dining.html">Plan an event</a>
+              <a class="button ghost" href="cellar.html">See the cellar</a>
+            </div>
+          </div>
+          <div class="split-visual" data-reveal>
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1200&q=85" alt="Chef plating food in a restaurant kitchen" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <div class="section-heading" data-reveal>
+            <div><p class="eyebrow">Full-stack thinking</p><h2>Behind the dining room is a service system.</h2></div>
+            <p>The public experience is luxury. The backend idea is practical: guest profiles, table status, deposits, private dining leads, and service timing.</p>
+          </div>
+          <div class="feature-list">
+            <div class="feature-row" data-reveal><span>01</span><p>Reservation form can connect to table inventory, deposits, guest notes, and email confirmations.</p><strong>Booking UX</strong></div>
+            <div class="feature-row" data-reveal><span>02</span><p>Private dining inquiries can become a CRM pipeline with menus, budgets, and follow-up tasks.</p><strong>Lead flow</strong></div>
+            <div class="feature-row" data-reveal><span>03</span><p>Ops dashboard previews covers seating, pacing, VIP guests, allergies, and kitchen fire times.</p><strong>Service OS</strong></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand"><img src="assets/ember-logo.svg" alt="Ember & Oak Steakhouse" /><p>A fictional luxury steakhouse website and reservation system concept built for Rutazigwa Junior's portfolio.</p></div>
+        <nav class="footer-nav"><a href="menu.html">Menu</a><a href="cellar.html">Cellar</a><a href="private-dining.html">Private Dining</a><a href="reservations.html">Reservations</a><a href="ops.html">Ops</a></nav>
+        <div class="footer-cta"><a class="button ember" href="reservations.html">Reserve</a><span class="footer-small">Portfolio demo - not a real restaurant.</span></div>
+      </div>
+    </footer>
+
+    <div class="modal" data-modal><div class="modal-card"><p class="eyebrow">Demo state</p><h3 data-modal-title>Portfolio demo</h3><p data-modal-text>This is a portfolio interaction.</p><button class="button ember" data-modal-close>Close</button></div></div>
+    <script src="script.js"></script>
+  </body>
+</html>
